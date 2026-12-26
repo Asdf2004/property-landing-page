@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliganj Residential Plots</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main Navigation">
+            <strong>Aliganj Greens</strong>
+            <a href="#highlights">Highlights</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#enquiry">Enquiry</a>
+            <a href="location">Location</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <p>Residential plots in Aliganj, Lucknow</p>
+            <p>Starting at ₹25 lakh </p>
+            <a class="cta" href="enquiry">Enquiry Now</a>
+        </section>
+
+        <section id="highlights">
+             <h2>Project Highlights</h2>
+             <div class="highlight-list">
+                <article class="highlight-card">
+                    <h3>Flaxible plot sizes</h3>
+                    <p>Choose from plots starting at 1,000 sq. ft</p>
+                </article>
+                <article class="highlight-card">
+                    <h3>Road access</h3>
+                    <p>Wide internal roads connect the plots</p>
+                </article>
+             </div>
+        </section>
+
+        <section id="location">
+            <h2>Location</h2>
+            <p>Aliganj, Lucknow, Uttar Pradesh</p>
+            <h3>Nearby landmark</h3>
+            <ul>
+                <li>Local market</li>
+                <li>School or college</li>
+                <li>Hospitals</li>
+            </ul>
+        </section>
+
+        <section id="gallery">
+            <h2>Project Gallery</h2>
+            <div class="gallery-grid">
+                <figure>
+                    <img src="assets/images/plot-1.jpg" 
+                    alt="Illustrative view of residential plots">
+                </figure>
+                <figure>
+                    <img src="assets/images/plot-2.jpg" 
+                    alt="Illustrative view of a landscaped community park">
+                    <figcaption>Green spaces</figcaption>
+                </figure>
+            </div>
+            <p>Images are for illustration only</p>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Where is the project located?
+                </button>
+                <p class="faq-answer">
+                    The plot is located at Aliganj, Lucknow.</p>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is the starting price?
+                </button>
+                <p class="faq-answer">
+                    Prices start from ₹25 lakh
+                </p>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I visite the property?
+                </button>
+                <p class="faq-answer">
+                    Yes! Submit the enquiry form to request a site visit.
+                </p>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I enquire?
+                </button>
+                <p class="faq-answer">
+                    Fill out the enquiry form on this website.
+                </p>
+            </div>
+        </section>
+
+        <section id="enquiry">
+            <h2>Interested in our project?</h2>
+            <p>Fill out the form. Our team will contact you.</p>
+            <form id="enquiryForm"
+                name="property-enquiry"
+                method="POST"
+                data-netlify="true"
+                action="success.html">
+
+                <input type="hidden" name="form-name" value="property-enquiry">
+                <input type="hidden" name="utm_source" id="utm_source">
+                <input type="hidden" name="utm_campaign" id="utm_campaign">
+                <input type="hidden" name="utm_content" id="utm_content">
+                <input type="hidden" name="fbclid" id="fbclid">
+
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="10 Digit Mobile Number" maxlength="10" required>
+                <small id="phoneMessage"></small>
+
+                <label for="budget">Your Budget</label>
+            <select id="budget" name="budget" required>
+                <option value="">Select Your budget</option>
+                <option value="20-30 lakh">20-30 lakh</option>
+                <option value="30-50 lakh">30-50 lakh</option>
+                <option value="50+ lakh">50+ lakh</option>
+    </select>
+
+    <p id="formMessage"></p>
+
+    <button type="submit">Submit Enquiry</button>
+</form>
+            <p id="formMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Aliganj Greens</h2>
+            <p>
+                Find your dream residential plot
+                in Aliganj, Lucknow.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="#hero">Home</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#location">Location</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Location: Aliganj, Lucknow</p>
+            <p>Phone: +91 9876543210</p>
+            <a href="#enquiry">Send Enquiry</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Aliganj Greens. All rights reserved.</p>
+        <p>Images and project details are illustrative placeholders.</p>
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
